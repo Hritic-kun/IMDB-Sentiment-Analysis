@@ -43,8 +43,5 @@ pip install -r requirements.txt
 ## 📊 Results Summary
 The model generates a confusion matrix and a classification report. Key visualizations are automatically saved to the `assets/` directory.
 
-## ⚠️ Important Note
-The `IMDB Dataset.csv` is excluded from Git due to its size. Please ensure it is placed in the `data/` folder before running the notebook.
-
 ## 📄 License
 MIT License - Feel free to use for educational purposes.
